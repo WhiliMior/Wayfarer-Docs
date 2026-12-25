@@ -6,10 +6,11 @@
 | --- | --- | --- |
 | 初次打开、连接、作答、等待、确认 | [连接](../systems/connection.md)、[旅伴](../systems/character.md) | 真正能用的服务和模型、题数、外观预览、错误恢复、命名与默认家 |
 | 小家、布置、工坊 | [小家](../systems/home.md)、[工坊](../systems/workshop.md) | 家庭照料、拖转缩放、人物行走、空间环境、摆位冲突、制作成本 |
-| 来信、出发、途中、归来 | [来信](../systems/help.md)、[旅程](../systems/journey.md) | 当前机会和时点、十封准备、真实分镜、失败单段恢复、纪念品到账 |
+| 来信、出发、途中、归来 | [来信](../systems/help.md)、[旅程](../systems/journey.md) | 当前机会和时点、新旅程九次准备及旧在途十次、八张真实分镜、单段恢复、完整阅读、一次归来到账 |
+| 新手穿越卡 | [来信与机会](../systems/help.md#穿越卡)、[账本](../systems/ledger.md) | 一次领取、同一原批次提前、无合法等待不可使用、重复确认和恢复不复赠不重扣 |
 | 书架、抽卡、衣橱 | [书架](../systems/shelf.md)、[抽卡](../systems/pools.md)、[衣橱](../systems/wardrobe.md) | 在途只读、四池真实三维首帧与当次概率、服装从获得到适配穿戴 |
-| 收藏、手记、旅伴、来源 | [收藏](../systems/keepsake.md)、[旅伴](../systems/character.md)、[来源](../systems/provenance.md) | 收藏来历、真实剧情、完整记录及可查状态；无回执不能冒充实时内容 |
-| 设置、商店、更新版本提示 | [设置](../systems/settings.md)、[商店](../systems/shop.md)，[账本](../systems/ledger.md) | 品牌目录、标准和大字、消耗回执、档位发放、存档不可破坏 |
+| 收藏、手记、旅伴、来源 | [收藏](../systems/keepsake.md)、[旅伴](../systems/character.md)、[来源](../systems/provenance.md) | 实际房型挂位、换房与归来、来源和原画可回看、完整手记及分享；无回执不能冒充实时内容 |
+| 设置、商店、更新版本提示 | [设置](../systems/settings.md)、[商店](../systems/shop.md)，[账本](../systems/ledger.md) | 实际目录、标准和大字、消耗回执、月卡独立及重叠权益、旧发放与存档不破坏 |
 | 三个许愿入口及万能选择 | [许愿](../systems/wish.md) | 预留卡、确认支持的目标、失败原订单、入库与使用 |
 
 ## 发布门禁
