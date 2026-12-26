@@ -30,6 +30,7 @@
 
 ### 跨系统契约
 - [系统关系](contracts/graph.md)
+- [单本故事制作资源契约](contracts/book-production.md)
 - [事件与结果](contracts/events.md)
 - [谁可写入](contracts/ownership.md)
 - [兼容与恢复](contracts/compatibility.md)
